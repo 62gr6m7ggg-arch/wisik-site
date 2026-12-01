@@ -1,0 +1,43 @@
+name: D02 gepubliceerde film synchroniseren
+on:
+  push:
+    branches:
+      - publish/d02-roadie-20261201
+    paths:
+      - .github/workflows/sync-d02-20261201.yml
+permissions:
+  contents: write
+jobs:
+  kopieer:
+    if: github.event.head_commit.message == 'D02: haal de gepubliceerde film op voor bronsynchronisatie'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Neem de zes geverifieerde bestanden over van Cloudflare
+        shell: bash
+        env:
+          PUBLICATIE: https://a54d5958.wisik-site.pages.dev
+        run: |
+          set -euo pipefail
+          werkmap="$(mktemp -d)"
+          trap 'rm -rf "$werkmap"' EXIT
+          haal() {
+            local pad="$1" verwacht="$2"
+            mkdir -p "$werkmap/$(dirname "$pad")"
+            curl --fail --silent --show-error --location --proto '=https' --proto-redir '=https' --connect-timeout 12 --max-time 100 --max-filesize 25000000 --output "$werkmap/$pad" "$PUBLICATIE/$pad"
+            echo "$verwacht  $werkmap/$pad" | sha256sum --check --status
+            install -m 0644 "$werkmap/$pad" "public/$pad"
+            git add -- "public/$pad"
+          }
+          haal 'assets/data/flirt-content-review.json' 'fddf46cce275d70ea4ab4c731524c482a90f57bf9d5c81c5b5c300d3ac56fbde'
+          haal 'assets/data/grabbelton-videos.json' '5d0a99b3bf8e9976596ce07cfd076a7f28acfeb41ef128b77288575513c242df'
+          haal 'films/rekenklaar/D02/captions.vtt' '4c583b959ff16845d9e9342ea495e806d9c239154d937d8c62de332e968ae841'
+          haal 'films/rekenklaar/D02/flirt.mp4' 'ed4fd14d83d092e7b8ec5535fcbb19ebff8435f04cbcee2b25604319022824b7'
+          haal 'films/rekenklaar/D02/poster.jpg' 'a59030a2f6b9f26de1fd8b0206dc213844fdb214c10426f85f66464c9e49b6d2'
+          haal 'films/rekenklaar/D02/transcript.html' '996fe3886000d4869dba71b6ff54fefa36cf0a85ddd7746bbb117722de64a693'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'D02: neem de goedgekeurde Roadie-film met geluid en bijlagen over'
+          git push origin HEAD:refs/heads/publish/d02-roadie-20261201
