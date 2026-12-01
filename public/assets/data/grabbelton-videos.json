@@ -12,9 +12,9 @@
     {
       "id": "wisik-flirt-a01",
       "status": "published",
-      "title": "Plaatswaarde",
-      "summary": "Waarom hetzelfde cijfer op een andere plaats een andere waarde krijgt.",
-      "durationSeconds": 50,
+      "title": "Zeven wát?",
+      "summary": "Roadie deelt festivalbandjes uit. Hoeveel bandjes stelt de 7 voor op de bonnen 4.072 en 4.702?",
+      "durationSeconds": 55,
       "wristbands": [
         "PABO"
       ],
@@ -29,8 +29,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A01"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-a01-ac5da9221d9a3d7a",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {

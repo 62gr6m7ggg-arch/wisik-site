@@ -14,29 +14,36 @@
       "code": "A01",
       "verdict": "aligned",
       "expectedMisconception": "De waarde van een cijfer wordt los gezien van zijn positie in het getal.",
-      "intendedInsight": "Dezelfde 7 kan 7, 70 of 700 voorstellen; in 4.072 vertegenwoordigt hij zeven tientallen, dus 70.",
-      "observedContent": "Titel en poster: Plaatswaarde. Script breekt de gedachte dat het cijfer op zichzelf zijn waarde bepaalt. De kernillustratie toont 4-0-7-2 in een plaatswaardetabel en markeert de 7 onder tiental.",
+      "intendedInsight": "In 4.072 staat de 7 voor zeven tientallen. In 4.702 staat hij voor zeven honderdtallen.",
+      "observedContent": "Bij de bandjesuitgifte koppelt Roadie losse bandjes, bundels van tien en dozen van honderd aan de plaats van een cijfer op de bestelbon.",
       "visualEvidence": [
         {
-          "timestamps": "4,000 s; 48,744 s",
-          "observation": "Intro met juiste titel en code; oorspronkelijke statische herstelset-slotkaart is vervangen door een neutrale Wisik-slotachtergrond; inhoudelijke scènes daarvoor zijn ongewijzigd."
+          "timestampsSeconds": [
+            18,
+            25,
+            33
+          ],
+          "observation": "Bij de eerste bestelling vertegenwoordigt de zeven zeven bundels van tien."
         },
         {
-          "timestamps": "12,000; 21,000; 30,000; 39,000 s",
-          "observation": "Plaatswaardetabel duizendtal/honderdtal/tiental/eenheid, geel gemarkeerde 7 bij tiental; tekst waarde 70."
+          "timestampsSeconds": [
+            43,
+            51
+          ],
+          "observation": "Op de nieuwe bon staat de zeven bij de honderdtallen en zijn zeven dozen nodig."
         }
       ],
-      "captionEvidence": "35,979–40,136 s: “In 4.072 staat hij bij de tientallen. Daarom is zijn waarde 70.”",
+      "captionEvidence": "Mijn zeven staat bij de tientallen. Zeven bundels dus, met tien bandjes in elke bundel. Op de nieuwe bon stelt de zeven zevenhonderd bandjes voor.",
       "notes": [],
       "videoId": "wisik-flirt-a01",
-      "title": "Plaatswaarde",
+      "title": "Zeven wát?",
       "fingerprints": {
         "misconception": "d9a69f8afdd497028a153c954c390cfa3c2114ac0798da1557e668b804ca5f54",
-        "catalogItem": "0aee80fc81489c0edbcf75d3d82689db6da4b6cfe2a09d2dbc5a0246920414fb",
-        "video": "c4d856ba53ca9154764a6894a04f72855d9566030ab872814135b8294a547802",
-        "poster": "c274d380cdbd4d07c7d779e95f7c76e463170574a979c098cc8920ed9aaebccd",
-        "captions": "6ca08c35858f13dad1e69813942be9585e0e29d06c70befebcfbb63008b7fe88",
-        "transcript": "b43b2302108b8358366854a9eddb6e13ed866ba645e5f87c6b4eadedea9bd29f"
+        "catalogItem": "b199feedc0055f77ac7c64c4eb9f7790fc648d399cae0457b2d5805b9bbe1e56",
+        "video": "a53f7b4d150b52bf7d4227388c1fdadd9834cabd52b0fb499b1a784f4c07e522",
+        "poster": "220d1fa591254d9be3b095934f08f49209f608815dfac8fa9298d71b22944418",
+        "captions": "b1151f50b8d570563bff4667d5c0f89fafe6e3b83a88da0c49f1797b1029803b",
+        "transcript": "9c4e7e56dbdca9ad58c5f993a6d7bc66559a295c94a3924984a5d666df63dc9f"
       }
     },
     {
