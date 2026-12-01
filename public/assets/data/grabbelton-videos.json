@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-12-01",
   "series": {
     "title": "Wisik-flirts · festivalversie v1",
     "targetMinimum": 30,
@@ -588,9 +588,9 @@
     {
       "id": "wisik-flirt-d02",
       "status": "published",
-      "title": "Aantal of aandeel",
-      "summary": "Waarom een groter aantal niet automatisch een groter aandeel betekent.",
-      "durationSeconds": 49,
+      "title": "Welke tent zingt mee?",
+      "summary": "Roadie telt meezingers in twee festivaltenten. Waar zingen de meeste mensen mee en waar zingt het grootste deel van het publiek mee?",
+      "durationSeconds": 64,
       "wristbands": [
         "PABO"
       ],
@@ -605,8 +605,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "D02"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-d02-cbcd58b13029c1e3",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {
