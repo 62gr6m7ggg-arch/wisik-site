@@ -205,8 +205,8 @@
       "id": "wisik-flirt-b01",
       "status": "published",
       "title": "Een grotere noemer",
-      "summary": "Waarom een grotere noemer bij hetzelfde geheel juist een kleiner stuk kan betekenen.",
-      "durationSeconds": 49,
+      "summary": "Roadie snijdt voor de geluidsploeg twee even grote broden, het ene in zes gelijke stroken en het andere in acht. Je mag één stuk pakken. Welk stuk is groter?",
+      "durationSeconds": 59,
       "wristbands": [
         "PABO"
       ],
@@ -221,8 +221,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "B01"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-b01-44e0807326ac1dde",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {
