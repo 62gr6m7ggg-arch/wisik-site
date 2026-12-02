@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "series": {
     "title": "Wisik-flirts · festivalversie v1",
     "targetMinimum": 30,
@@ -132,9 +132,9 @@
     {
       "id": "wisik-flirt-a06",
       "status": "published",
-      "title": "Kwadrateren is niet verdubbelen",
-      "summary": "Waarom kwadrateren iets anders is dan een getal verdubbelen.",
-      "durationSeconds": 49,
+      "title": "Kwadrateren of verdubbelen?",
+      "summary": "Roadie laat bezoekers naar het podium lopen. Zijn twee rijen van zes genoeg voor zes in het kwadraat?",
+      "durationSeconds": 61,
       "wristbands": [
         "PABO"
       ],
@@ -149,8 +149,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A06"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-a06-c12628031fd34567",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-02",
   "reviewer": "Codex — AI-ondersteunde inhoudelijke review; geen onafhankelijke docentbeoordeling",
   "scope": {
     "text": "Volledige titels, catalogusbeschrijvingen, Nederlandse ondertiteling en transcripten vergeleken met het canonieke foutpatroon.",
@@ -195,30 +195,39 @@
     {
       "code": "A06",
       "verdict": "aligned",
-      "expectedMisconception": "x² wordt geïnterpreteerd als 2 × x.",
-      "intendedInsight": "6² betekent 6 × 6 = 36, terwijl verdubbelen 2 × 6 = 12 geeft.",
-      "observedContent": "Titel en poster: Kwadrateren is niet verdubbelen. Het script benoemt de verkeerde interpretatie van het kleine tweetje en laat kwadrateren aansluiten op een vierkant met zes rijen van zes.",
+      "expectedMisconception": "De leerling leest de exponent twee als vermenigvuldigen met twee.",
+      "intendedInsight": "Kwadrateren vermenigvuldigt een getal met zichzelf: 6² = 6 × 6 = 36 en 4² = 4 × 4 = 16. Vier verdubbelen geeft acht.",
+      "observedContent": "Roadie laat eerst twee rijen van zes op de blauwe vloer staan, vraagt om een voorspelling en laat vier extra rijen aansluiten. Bij 4² blijft de vloer leeg tijdens de denkpauze.",
       "visualEvidence": [
         {
-          "timestamps": "4,000 s; 47,616 s",
-          "observation": "Intro met juiste titel en code; oorspronkelijke statische herstelset-slotkaart is vervangen door een neutrale Wisik-slotachtergrond; inhoudelijke scènes daarvoor zijn ongewijzigd."
+          "timestampsSeconds": [
+            15,
+            21,
+            26,
+            37
+          ],
+          "observation": "De twaalf bezoekers blijven staan tijdens de voorspelling. Na de uitleg toont het festivalbord 6² = 6 × 6 = 36 bij zes rijen van zes."
         },
         {
-          "timestamps": "12,000; 21,000; 30,000; 39,000 s",
-          "observation": "Vierkant rooster met zes kolommen en zes rijen; daarnaast 6² = 6 × 6 = 36 en de contrasterende bewerking 2 × 6 = 12."
+          "timestampsSeconds": [
+            46,
+            56,
+            59
+          ],
+          "observation": "Na de lege vloer lopen vier rijen van vier naar voren. Het bord vergelijkt 4² = 4 × 4 = 16 met 2 × 4 = 8."
         }
       ],
-      "captionEvidence": "39,223–42,866 s: “Kwadrateren is een getal met zichzelf vermenigvuldigen.”",
+      "captionEvidence": "Voor het dubbele had ik twee rijen van zes. Voor het kwadraat heb ik zés rijen van zes nodig. Dacht je acht? Dan had je vier verdubbeld.",
       "notes": [],
       "videoId": "wisik-flirt-a06",
-      "title": "Kwadrateren is niet verdubbelen",
+      "title": "Kwadrateren of verdubbelen?",
       "fingerprints": {
         "misconception": "b96a02e59ca791ac00dcd54c58a19d5e0d23576024d6bc017d35c786e208a383",
-        "catalogItem": "532f379ea090fede45cefc3607ef61cbb78ac17682b6003bf06cb0c32b27fa4e",
-        "video": "12bbfc16079b0ae570c8be57cb29b248d90fcb8618e5ee16d3e0a96617dd0c9d",
-        "poster": "581df7aaf0124f6a8fae754b72d4cbfbd6bf7a4b80141adc63a5a94f63b8ba44",
-        "captions": "5db5d449de47df53d69e20a15fadbf6072545f4b2c710f84ffbefb0bb6c9b5de",
-        "transcript": "4f42684149f22f7d6a67ef42bfb1756af6d0d9e75e400d13a61e445a7b6bcce1"
+        "catalogItem": "b9a34333c29e8eb000aa9350d1ab54c0175536e9fa8cdcc79ecc13cd6312a800",
+        "video": "a75274d21e06cbc1e99aae9203343063f3ecfb73b4484712e1b457070be8bed0",
+        "poster": "0674120a0d32c81064c501f433947a412fd5a5dd86000a11cbe26e249443f775",
+        "captions": "6caf1bca62eda47ed13dd7cec2364c3b5f6c1a56651d8ed13e5c41818d4ce647",
+        "transcript": "ec65a924ad8fdff3d60ab1307b0418349286dc700be89dba3a2c85ba0a1705c3"
       }
     },
     {
