@@ -156,9 +156,9 @@
     {
       "id": "wisik-flirt-a07",
       "status": "published",
-      "title": "Worteltrekken is niet halveren",
-      "summary": "Waarom worteltrekken de zijlengte terugzoekt en niet het getal halveert.",
-      "durationSeconds": 52,
+      "title": "De vierkante dansvloer",
+      "summary": "Roadie bouwt een vierkante dansvloer van 36 lichttegels. Hoeveel tegels liggen er langs één kant?",
+      "durationSeconds": 62,
       "wristbands": [
         "PABO"
       ],
@@ -173,8 +173,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A07"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-a07-7a1dcc7ce23bdbec",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {

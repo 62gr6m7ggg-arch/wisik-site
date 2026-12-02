@@ -233,30 +233,39 @@
     {
       "code": "A07",
       "verdict": "aligned",
-      "expectedMisconception": "De vierkantswortel wordt verward met delen door twee.",
-      "intendedInsight": "√144 zoekt de niet-negatieve zijlengte van een vierkant met oppervlakte 144; 12 × 12 = 144, dus de wortel is 12 en niet 72.",
-      "observedContent": "Titel en poster: Worteltrekken is niet halveren. Het script contrasteert halveren met het terugzoeken van een gelijke breedte en hoogte. De vierkantscontext maakt de positieve zijlengte passend zonder extra leerdoelen.",
+      "expectedMisconception": "De leerling verwart het trekken van de vierkantswortel met halveren.",
+      "intendedInsight": "Bij een vierkante vloer geeft de vierkantswortel van het totale aantal tegels het aantal tegels langs één zijde.",
+      "observedContent": "Roadie vergelijkt twee rijen van achttien met zes rijen van zes en stelt de vraag opnieuw voor 49 tegels.",
       "visualEvidence": [
         {
-          "timestamps": "4,000 s; 50,880 s",
-          "observation": "Intro met juiste titel en code; oorspronkelijke statische herstelset-slotkaart is vervangen door een neutrale Wisik-slotachtergrond; inhoudelijke scènes daarvoor zijn ongewijzigd."
+          "timestampsSeconds": [
+            18,
+            24,
+            32,
+            39
+          ],
+          "observation": "Dezelfde 36 lichttegels verschuiven van een langwerpige vloer naar een vierkant van zes bij zes."
         },
         {
-          "timestamps": "12,000; 21,000; 30,000; 39,000 s",
-          "observation": "Vierkant rooster met twaalf rijen en twaalf kolommen; zijde onder en links gelabeld 12. Daarnaast √144 = 12 en afgewezen halveerbewerking 144 : 2 = 72."
+          "timestampsSeconds": [
+            54,
+            59,
+            61
+          ],
+          "observation": "Na de denkpauze toont het bord zeven bij zeven voor de vierkante vloer met 49 tegels."
         }
       ],
-      "captionEvidence": "23,365–28,220 s: “12 × 12 geeft precies 144 vakjes. Daarom is √144 gelijk aan twaalf.”",
+      "captionEvidence": "Achttien naast elkaar, en maar twee rijen diep? De wortel van zesendertig is zes.",
       "notes": [],
       "videoId": "wisik-flirt-a07",
-      "title": "Worteltrekken is niet halveren",
+      "title": "De vierkante dansvloer",
       "fingerprints": {
         "misconception": "a756dc9935764c39c55e1d95d586a0c2592387a7a2be1e1289dba190e3888e23",
-        "catalogItem": "9f382f75e659417a8a3ab2bbf1c9fcdc2646c96f6cd3f79a0149cb3f9ea66a83",
-        "video": "2c69ca4d051f7dcab0a2e9489d14ac582f7373b3e76503c7a8a4c549d61c87fc",
-        "poster": "74fb15cafe1291bc3c9ca5fb2509a4973a417af5e0e12b1c84769d7eb64b1818",
-        "captions": "782685d31a799ea2cb84c98d4514243cd4ed2ed5cd9c38372cebf2661b76fada",
-        "transcript": "7b43b97d3f3d0db3fd8d2e6fbf64ef6bca3fe3e11de6efb8d7f8e147321f303a"
+        "catalogItem": "49e15191b619f14248f7e818702ed8d19df7486da74c8c66bd3ec8d785e84d15",
+        "video": "e8c554997cc93e1a69848a5b3f9208ec76b338177c52a036d0c369853112bc6d",
+        "poster": "56d027dc7d6ea7602977c24a47222af69dce7e3383faa44cc8bc06d61cb0927a",
+        "captions": "1f67053cd0b2b6de755457551a1153e20a24179c52c6ec58fd726824171dd645",
+        "transcript": "26f09ba7bc9ccc44fc73bba0e091380f83a88b847e8517ee8ba9d2a887d6dcd0"
       }
     },
     {
