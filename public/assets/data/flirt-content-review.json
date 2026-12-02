@@ -309,25 +309,39 @@
     {
       "code": "B01",
       "verdict": "aligned",
-      "intendedInsight": "Bij één stuk van hetzelfde geheel geeft een grotere noemer een kleiner stuk.",
-      "observedContent": "Titel, script en beeld vergelijken 1/6 met 1/8 van even grote taarten. De verleiding acht is groter wordt doorbroken doordat dezelfde taart over meer stukken wordt verdeeld.",
+      "intendedInsight": "Van even grote broden is een zesde groter dan een achtste. Als de broden verschillen in lengte, kunnen een zesde en een achtste even lang zijn.",
+      "observedContent": "Roadie legt twee even grote broden gelijk en vergelijkt één van zes stroken met één van acht. De slotvraag vergelijkt een achtste van een brood van 48 cm met een zesde van een brood van 36 cm.",
       "visualEvidence": [
-        "4 s: titelkaart Een grotere noemer, code B01.",
-        "12, 21, 30 en 39 s: twee even grote cirkels met zes respectievelijk acht gelijke sectoren; één zesde heeft zichtbaar meer oppervlakte dan één achtste.",
-        "47,856 s: eindkaart met B01; poster toont dezelfde titel en code."
+        {
+          "timestampsSeconds": [
+            16,
+            23,
+            30,
+            36
+          ],
+          "observation": "De broden worden in zes en acht gelijke stroken verdeeld. De twee porties liggen met de uiteinden gelijk. Bij de houtoven toont het houten krijtbord dat een zesde groter is dan een achtste."
+        },
+        {
+          "timestampsSeconds": [
+            44,
+            48,
+            55
+          ],
+          "observation": "In de slotvraag zijn de broden 48 en 36 centimeter lang. De verdelingen in acht en zes stukken leveren stroken van elk 6 centimeter op."
+        }
       ],
-      "captionEvidence": "Bij één stuk van hetzelfde geheel betekent een grotere noemer juist een kleiner stuk.",
+      "captionEvidence": "Van deze even grote broden is een zesde groter dan een achtste. Allebei zes centimeter.",
       "notes": [],
       "expectedMisconception": "De grootte van de noemer wordt rechtstreeks aan de grootte van de breuk gekoppeld.",
       "videoId": "wisik-flirt-b01",
       "title": "Een grotere noemer",
       "fingerprints": {
         "misconception": "dbd8dcfa82086fd64ef40910c6a33d42b461f83b9c6e40afe2853d619484f152",
-        "catalogItem": "3d7c0f82fe2f230f978866fe6ab02fa5e9e37470e8de4820d1d73f161cab0442",
-        "video": "b66d525b081dd79696ed5a55c70f8e138ed6c5dc24f44923394916237829b753",
-        "poster": "3f4e039d54ecdf6f91d906b1f152d80dd9da6a3d0e9965eb208b12e37226f9d1",
-        "captions": "64d41055cfa0d1b5dd95c7618cea4cc3cfa93a5dacfffc3b25fbe34aa066071e",
-        "transcript": "c4efd8e246dad2823ba16ede5de3900193ee6b47ec9068fd3b4e1d753754eb2f"
+        "catalogItem": "c95209e379bcf0e42a31e2afe4c39bd6b2f33bff607cabf0e648a88d1f0427dd",
+        "video": "964b9f7d394770f7cf830710955389b14101156af1489ff39153458f50d078ab",
+        "poster": "8efca88dbf5ef5d8774cad748b462f31754e23bb47e8eea4d5e05aceaa8a8dd6",
+        "captions": "7cca59d50f3bbada5099768264497d814ff848a4d60016f749ba0182ce4487d8",
+        "transcript": "2cecf898ba16ca8600d7584785526029abf4574346ac80e8b50a8c97008738c0"
       }
     },
     {
