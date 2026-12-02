@@ -271,30 +271,39 @@
     {
       "code": "A08",
       "verdict": "aligned",
-      "expectedMisconception": "“3 rest 2” wordt genoteerd als 3,2, alsof de rest tienden zijn.",
-      "intendedInsight": "Bij 23 : 7 zijn de twee overgebleven koekjes de gezamenlijke rest; verder verdelen geeft ieder 2/7 extra en niet 2/10, dus 3 rest 2 is geen 3,2.",
-      "observedContent": "Titel en poster: De rest achter de komma? Script en beeld houden de zeven porties van drie en de gezamenlijke rest van twee uit elkaar. Het script maakt ook expliciet wat 3,2 per persoon zou betekenen.",
+      "expectedMisconception": "De leerling schrijft de rest van een deling direct achter de komma van het quotiënt.",
+      "intendedInsight": "Elke tafel krijgt een gelijk deel van de rest. Bij vier tafels levert een rest van twee een half flesje per tafel op. Bij vijf tafels levert dezelfde rest vier tiende flesje per tafel op.",
+      "observedContent": "Roadie verdeelt eerst hele flesjes over de dienbladen en schenkt de twee resterende flesjes gelijk uit. De glazen laten de verdeling per tafel zien.",
       "visualEvidence": [
         {
-          "timestamps": "4,000 s; 46,728 s",
-          "observation": "Intro met juiste titel en code; oorspronkelijke statische herstelset-slotkaart is vervangen door een neutrale Wisik-slotachtergrond; inhoudelijke scènes daarvoor zijn ongewijzigd."
+          "timestampsSeconds": [
+            16,
+            24,
+            30,
+            36
+          ],
+          "observation": "Bij veertien flesjes en vier tafels is 3,2 een voorspelling. Na het schenken staat er bij één dienblad drie plus een half, samen 3,5."
         },
         {
-          "timestamps": "12,000; 21,000; 30,000; 39,000 s",
-          "observation": "Zeven vakken met ieder drie gele koekjes en daaronder twee losse rode koekjes. Tekst 23 : 7 = 3 rest 2, niet 3,2; kernzin Rest 2 zijn twee helen. Niet twee tienden."
+          "timestampsSeconds": [
+            47,
+            54,
+            60
+          ],
+          "observation": "Bij zeventien flesjes voor vijf tafels blijven opnieuw twee flesjes over. Het bord toont 2 : 5 = 0,4 en 3 + 0,4 = 3,4 flesjes per tafel."
         }
       ],
-      "captionEvidence": "30,105–33,021 s: “krijgt ieder 2/7 koekje extra. Niet 2/10.”",
+      "captionEvidence": "Die twee die ik overhad, waren voor de vier tafels sámen. Nu deel je die twee door vijf. Vier tiende erbij.",
       "notes": [],
       "videoId": "wisik-flirt-a08",
       "title": "De rest achter de komma?",
       "fingerprints": {
         "misconception": "ed88acd3df52221f1e7a290a226cb8181d8556c3fb5cfa1a98445f73c15df550",
-        "catalogItem": "14bbbe5038956ce33660802f51b3bf2309b17ac2620d1bfdd626ef7b71d5b303",
-        "video": "7c540b321e5cba64c5c73497bc8b20f2d3ea172e229d32856380362c6cd9af6d",
-        "poster": "1729530fea26e47d0825a8775c46bd1b2a91ce34b37ca2ec2ff56c95f5bc4975",
-        "captions": "583731bfd3e108bc09ea9e8fa32a130cec5abd16165a38c832ebbb67ee4aab0e",
-        "transcript": "8abe922db5fde1525c69ed314bb4edfcc56f4198b335b45c8ee03c1ae89bb321"
+        "catalogItem": "43e998dd95a623d51c229fc682d7f463854ab8f9137378b123e5513d4a967c4f",
+        "video": "42193f6f0a1d1f4e69cfd1871c39b16edc1620389aef16a43867e8b598d6e7e1",
+        "poster": "d02bdb240fe8d8501bdefa09ef1d8ce24d705e753837081e11a2b06ff3a13b7e",
+        "captions": "94e06fc57c5d0bdfa2e01b5202ed4b11e8e8408e95418de6126455aeac62eb42",
+        "transcript": "20ec38fa111344f280efe230433b4a04df280eab44bd4a57288a234db4d73bfa"
       }
     },
     {

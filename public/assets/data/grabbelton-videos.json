@@ -181,8 +181,8 @@
       "id": "wisik-flirt-a08",
       "status": "published",
       "title": "De rest achter de komma?",
-      "summary": "Waarom drie rest twee niet hetzelfde betekent als drie komma twee.",
-      "durationSeconds": 48,
+      "summary": "Roadie verdeelt veertien flesjes Belgisch abdijbier over vier tafels. Wat krijgt elke tafel van de twee flesjes die overblijven?",
+      "durationSeconds": 62,
       "wristbands": [
         "PABO"
       ],
@@ -197,8 +197,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A08"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-a08-57a8220156071edd",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {
