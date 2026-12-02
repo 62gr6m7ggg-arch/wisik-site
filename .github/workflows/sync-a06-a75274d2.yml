@@ -1,0 +1,32 @@
+name: Synchroniseer A06
+on:
+  push:
+    branches: ['publish/a06-roadie-a75274d2']
+    paths: ['.github/workflows/sync-a06-a75274d2.yml']
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Controleer en bewaar de zes vrijgegeven bestanden
+        shell: bash
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/a06-sums" <<'SUMS'
+          93d07c04644d7f8fb7ef56b8594dfa42d4b3a8cf9a4232f91e2cdc72f9b4f29a  public/assets/data/flirt-content-review.json
+          05ec81171b46c923364687703f0836b1bc438f267cd2000fb667626b69954574  public/assets/data/grabbelton-videos.json
+          6caf1bca62eda47ed13dd7cec2364c3b5f6c1a56651d8ed13e5c41818d4ce647  public/films/rekenklaar/A06/captions.vtt
+          a75274d21e06cbc1e99aae9203343063f3ecfb73b4484712e1b457070be8bed0  public/films/rekenklaar/A06/flirt.mp4
+          0674120a0d32c81064c501f433947a412fd5a5dd86000a11cbe26e249443f775  public/films/rekenklaar/A06/poster.jpg
+          ec65a924ad8fdff3d60ab1307b0418349286dc700be89dba3a2c85ba0a1705c3  public/films/rekenklaar/A06/transcript.html
+          SUMS
+          while read -r hash path; do
+            curl -fsSL --retry 2 --max-time 100 --max-filesize 26000000 --proto '=https' --proto-redir '=https' -o "$path" "https://37fd07d0.wisik-site.pages.dev/${path#public/}"
+          done < "$RUNNER_TEMP/a06-sums"
+          sha256sum -c "$RUNNER_TEMP/a06-sums"
+          while read -r hash path; do git add -- "$path"; done < "$RUNNER_TEMP/a06-sums"
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Synchroniseer de goedgekeurde A06 met wisik.nl'
+          git push origin HEAD:refs/heads/publish/a06-roadie-a75274d2
