@@ -348,9 +348,9 @@
     {
       "id": "wisik-flirt-b07",
       "status": "published",
-      "title": "Verhoudingen vergroten",
-      "summary": "Waarom een verhouding behouden betekent dat beide aantallen met dezelfde factor meegroeien.",
-      "durationSeconds": 52,
+      "title": "Soundcheck op het hoofdpodium",
+      "summary": "Roadie test de ledschermen voor de gitariste. Het scherm groeit van twee naar acht panelen breed. Hoe hoog moet het worden om dezelfde verhouding te houden?",
+      "durationSeconds": 60,
       "wristbands": [
         "PABO"
       ],
@@ -365,8 +365,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "B07"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-b07-6d4257e0010bf60b",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {
