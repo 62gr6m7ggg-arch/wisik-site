@@ -1176,41 +1176,43 @@
       "verdict": "aligned",
       "expectedMisconception": "Bij een vraag naar het rekenkundig gemiddelde wordt de middelste of meest voorkomende waarde gekozen.",
       "intendedInsight": "Modus, mediaan en gemiddelde beantwoorden verschillende vragen; voor het gemiddelde telt het totaal gedeeld door het aantal waarden.",
-      "observedContent": "De geordende rij 1, 1, 3, 5, 10 heeft modus 1, mediaan 3 en gemiddelde 20/5 = 4. Titel, script en één rij kaarten tonen deze drie verschillende uitkomsten correct en confronteren expliciet ‘het vaakst = gemiddelde’.",
+      "observedContent": "Bij de afbouw horen de aantallen 1, 1, 3, 5 en 10. De twee enen markeren de modus, de middelste drie de mediaan. De twintig cases worden verdeeld tot vier per crewlid.",
       "visualEvidence": [
         {
-          "timestamps": [
-            4
+          "timestampsSeconds": [
+            8,
+            15,
+            22
           ],
-          "observation": "Titelkaart ‘Gemiddelde, mediaan en modus’ met code D04."
+          "observation": "De vijf crewleden staan op volgorde. Eerst krijgen de twee enen een krijtlus, daarna de drie in het midden."
         },
         {
-          "timestamps": [
-            12,
-            21,
-            30,
-            39
+          "timestampsSeconds": [
+            32,
+            41,
+            46
           ],
-          "observation": "Vijf kaarten 1, 1, 3, 5, 10; beide enen krijgen ‘modus’, de 3 krijgt ‘mediaan’; onderaan staat ‘gemiddelde = 20 : 5 = 4’."
+          "observation": "De cases rollen naar vijf gelijke rijen. Twintig gedeeld door vijf geeft vier."
         },
         {
-          "timestamps": [
-            47.376
+          "timestampsSeconds": [
+            50,
+            56
           ],
-          "observation": "Afsluiting verwijst naar de herstelset."
+          "observation": "Vijf extra cases uit de truck leveren vijfentwintig cases en een gemiddelde van vijf."
         }
       ],
-      "captionEvidence": "Voor het gemiddelde kijken we naar het totaal: 20.",
+      "captionEvidence": "Vier voor ieder. Twintig cases, vijf crewleden. Twintig gedeeld door vijf is vier.",
       "notes": [],
       "videoId": "wisik-flirt-d04",
-      "title": "Gemiddelde, mediaan en modus",
+      "title": "Na de toegift",
       "fingerprints": {
         "misconception": "21938cd7e7f4abbb542de6cc640191c5022a45d0bafa6c50a8cd9b4414c91e18",
-        "catalogItem": "3866a64f15bdc4567bc40e9d54ab8bd367a9375d707f6767d8eb55ea361ddd89",
-        "video": "ae98ba7b0388cdcd3f1d217e316cfadf8b563ba94cb9564ad64256cf3f12a4b3",
-        "poster": "863421b580c28e3883d813b8ecacf076fbe42cabcb0519d8297adb907012998e",
-        "captions": "d0b56ced8f2138874db90f36b7777dabda7b678d97384878f96966f4e2f1810b",
-        "transcript": "7c3195c4abcc0c1328880b0ad45cb9c8a084dd567b4b70fcc35e003775b28bdd"
+        "catalogItem": "67aa29f4bab5a1fe584a866764f910acbfd5c0d8802fdaef268d2628f713dd3e",
+        "video": "90ebe05d8d94a7ed2c4a17c685d69ff410f97d5d3b98f8386c4682f846031958",
+        "poster": "c119559da9c4dc5b173eb18f1bed11070ce70b2d2931ee2c90fb996e80f7a044",
+        "captions": "52618a8a6c0dceebab2277c67d279a2fe31813153e32d34355b373c884e31695",
+        "transcript": "8bb72f106dc8b5011dacf859566c704aa3032532c334ef9d9f362ef24f8789d8"
       }
     },
     {

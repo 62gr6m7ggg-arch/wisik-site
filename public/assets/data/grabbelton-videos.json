@@ -636,9 +636,9 @@
     {
       "id": "wisik-flirt-d04",
       "status": "published",
-      "title": "Gemiddelde, mediaan en modus",
-      "summary": "Waarom gemiddelde, mediaan en modus drie verschillende samenvattingen zijn.",
-      "durationSeconds": 48,
+      "title": "Na de toegift",
+      "summary": "Roadie en vijf crewleden verdelen de flightcases na de toegift. Welke waarde is de modus, welke de mediaan en hoeveel cases rijdt ieder gemiddeld?",
+      "durationSeconds": 60,
       "wristbands": [
         "PABO"
       ],
@@ -653,8 +653,8 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "D04"
       },
-      "release": "festival-v1",
-      "audioMode": "legacy",
+      "release": "roadie-d04-90ebe05d8d94a7ed",
+      "audioMode": "embedded",
       "captionsBurnedIn": false
     },
     {
