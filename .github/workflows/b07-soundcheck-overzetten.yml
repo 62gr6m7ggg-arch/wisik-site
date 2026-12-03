@@ -1,0 +1,33 @@
+name: B07 vanuit de gepubliceerde soundcheck overnemen
+on:
+  push:
+    branches: [transfer/b07-soundcheck-regie]
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: a8b55097fc768ef2b86dee2c37c044f288cbf993
+      - name: Gecontroleerde B07-bestanden overnemen
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/b07.sha256" <<'HASHES'
+          6d4257e0010bf60bcd70d32b2bff59ad065499afbb20131db7197e9f2ddf7a87  public/films/rekenklaar/B07/flirt.mp4
+          be2c8416a2675d2f734c6aadc984f3da90ff9fbe7f8b58833f42a0d774280daf  public/films/rekenklaar/B07/poster.jpg
+          893e7173a6a91a0417b4ae4ecb4484743a4c68967fa889dc3c6b45c2f2a87ca2  public/films/rekenklaar/B07/captions.vtt
+          1063630528a065e342f698140abface47ad1f755b0122afb8a043371b754d670  public/films/rekenklaar/B07/transcript.html
+          f145834d52ec93357542011fae21a777cdd7305c2fee9c8e17a362f17203a887  public/assets/data/grabbelton-videos.json
+          7d402f180d373b1ea7d7dbcddf382628603d6b83773eaa99f790fd55efdbaa13  public/assets/data/flirt-content-review.json
+          HASHES
+          while read -r hash file; do
+            curl -fsSL --retry 2 "https://cb065085.wisik-site.pages.dev/${file#public/}" -o "$file"
+          done < "$RUNNER_TEMP/b07.sha256"
+          sha256sum --check "$RUNNER_TEMP/b07.sha256"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u -- public/films/rekenklaar/B07 public/assets/data
+          git commit -m 'B07: publiceer de soundcheck vanuit de regie'
+          git push origin HEAD:refs/heads/publish/b07-soundcheck-regie
