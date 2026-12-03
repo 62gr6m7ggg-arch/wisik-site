@@ -1,0 +1,35 @@
+name: Goedgekeurde horlogecorrecties overnemen
+on:
+  push:
+    branches: [transfer/roadie-horloges-20261203]
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 10071f85eb060fb0b3a1deb6bafe4f9fc5ff886e
+      - name: Gecontroleerde productieversie overnemen
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/films.sha256" <<'HASHES'
+          594b21c4d48406a1ebd2252bb72b4e1e04d8ba0ece5e5f0ee833bca2bc69dbb1  public/films/rekenklaar/A06/flirt.mp4
+          0bc992e7cbc5a5ba1da9d223d09da5e1a37a2d7adc140c9fa680fdb534cd7b34  public/films/rekenklaar/A07/flirt.mp4
+          c5e4bb53447ce93f0df12d359d4954d3733c650a1343b0c32a75fda11bd4609d  public/films/rekenklaar/B01/flirt.mp4
+          fce88e75a3acb0fc4597e42bba36d1b553c7bad4fcb6eb644bdc7691c61d337a  public/films/rekenklaar/C03/flirt.mp4
+          15e6df5f481c81c3cf29d4cfa1bd20a67023ddf6d62dd540490c28dfaa24544b  public/films/rekenklaar/C04/flirt.mp4
+          e3d939ecd3377852a800c39b37d2e3280215507c4d3ea87a71ce9461543b85c1  public/films/rekenklaar/C05/flirt.mp4
+          b1fb2f8427a79554cdb3e406734596847de5f5497c11943fbf989c0b538b0c5a  public/assets/data/grabbelton-videos.json
+          b0c8e1407c3f5a742e883b17c1a32e367534f03c6ca606e3d82111dc5090969e  public/assets/data/flirt-content-review.json
+          HASHES
+          while read -r hash file; do
+            curl -fsSL --retry 2 "https://b69b0201.wisik-site.pages.dev/${file#public/}" -o "$file"
+          done < "$RUNNER_TEMP/films.sha256"
+          sha256sum --check "$RUNNER_TEMP/films.sha256"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u -- public/films/rekenklaar public/assets/data
+          git commit -m 'Herstel Roadies horloge in zes goedgekeurde flirts'
+          git push origin HEAD:refs/heads/publish/roadie-horloges-20261203
