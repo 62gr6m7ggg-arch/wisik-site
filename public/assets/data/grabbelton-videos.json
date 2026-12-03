@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "series": {
     "title": "Wisik-flirts · festivalversie v1",
     "targetMinimum": 30,
@@ -149,7 +149,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A06"
       },
-      "release": "roadie-a06-c12628031fd34567",
+      "release": "roadie-a06-594b21c4d48406a1",
       "audioMode": "embedded",
       "captionsBurnedIn": false
     },
@@ -173,7 +173,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "A07"
       },
-      "release": "roadie-a07-7a1dcc7ce23bdbec",
+      "release": "roadie-a07-0bc992e7cbc5a5ba",
       "audioMode": "embedded",
       "captionsBurnedIn": false
     },
@@ -221,7 +221,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "B01"
       },
-      "release": "roadie-b01-44e0807326ac1dde",
+      "release": "roadie-b01-c5e4bb53447ce93f",
       "audioMode": "embedded",
       "captionsBurnedIn": false
     },
@@ -461,7 +461,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "C03"
       },
-      "release": "roadie-c03-66f007607d0b6863",
+      "release": "roadie-c03-fce88e75a3acb0fc",
       "audioMode": "embedded",
       "captionsBurnedIn": true
     },
@@ -485,7 +485,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "C04"
       },
-      "release": "roadie-c04-3d72a2e6b2c8c549",
+      "release": "roadie-c04-15e6df5f481c81c3",
       "audioMode": "embedded",
       "captionsBurnedIn": true
     },
@@ -509,7 +509,7 @@
         "toolId": "pabo-rekenklaar",
         "misconceptionCode": "C05"
       },
-      "release": "roadie-c05-3138b4ba35840c48",
+      "release": "roadie-c05-e3d939ecd3377852",
       "audioMode": "embedded",
       "captionsBurnedIn": true
     },
