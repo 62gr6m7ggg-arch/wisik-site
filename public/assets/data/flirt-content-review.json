@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "reviewedAt": "2026-12-02",
+  "reviewedAt": "2026-12-03",
   "reviewer": "Codex — AI-ondersteunde inhoudelijke review; geen onafhankelijke docentbeoordeling",
   "scope": {
     "text": "Volledige titels, catalogusbeschrijvingen, Nederlandse ondertiteling en transcripten vergeleken met het canonieke foutpatroon.",
@@ -223,8 +223,8 @@
       "title": "Kwadrateren of verdubbelen?",
       "fingerprints": {
         "misconception": "b96a02e59ca791ac00dcd54c58a19d5e0d23576024d6bc017d35c786e208a383",
-        "catalogItem": "b9a34333c29e8eb000aa9350d1ab54c0175536e9fa8cdcc79ecc13cd6312a800",
-        "video": "a75274d21e06cbc1e99aae9203343063f3ecfb73b4484712e1b457070be8bed0",
+        "catalogItem": "c45074695f1b84446f7c7762492569bd97cc7904383d095cbe24f6dc665a6c31",
+        "video": "594b21c4d48406a1ebd2252bb72b4e1e04d8ba0ece5e5f0ee833bca2bc69dbb1",
         "poster": "0674120a0d32c81064c501f433947a412fd5a5dd86000a11cbe26e249443f775",
         "captions": "6caf1bca62eda47ed13dd7cec2364c3b5f6c1a56651d8ed13e5c41818d4ce647",
         "transcript": "ec65a924ad8fdff3d60ab1307b0418349286dc700be89dba3a2c85ba0a1705c3"
@@ -261,8 +261,8 @@
       "title": "De vierkante dansvloer",
       "fingerprints": {
         "misconception": "a756dc9935764c39c55e1d95d586a0c2592387a7a2be1e1289dba190e3888e23",
-        "catalogItem": "49e15191b619f14248f7e818702ed8d19df7486da74c8c66bd3ec8d785e84d15",
-        "video": "e8c554997cc93e1a69848a5b3f9208ec76b338177c52a036d0c369853112bc6d",
+        "catalogItem": "b7da8da6cd51ca85d2dfeb5e9f3e6490f9494ce70d88bdddff87031be8548ef6",
+        "video": "0bc992e7cbc5a5ba1da9d223d09da5e1a37a2d7adc140c9fa680fdb534cd7b34",
         "poster": "56d027dc7d6ea7602977c24a47222af69dce7e3383faa44cc8bc06d61cb0927a",
         "captions": "1f67053cd0b2b6de755457551a1153e20a24179c52c6ec58fd726824171dd645",
         "transcript": "26f09ba7bc9ccc44fc73bba0e091380f83a88b847e8517ee8ba9d2a887d6dcd0"
@@ -337,8 +337,8 @@
       "title": "Een grotere noemer",
       "fingerprints": {
         "misconception": "dbd8dcfa82086fd64ef40910c6a33d42b461f83b9c6e40afe2853d619484f152",
-        "catalogItem": "c95209e379bcf0e42a31e2afe4c39bd6b2f33bff607cabf0e648a88d1f0427dd",
-        "video": "964b9f7d394770f7cf830710955389b14101156af1489ff39153458f50d078ab",
+        "catalogItem": "c298d15b76fb1754e01a6ab268a8b7dc3c882dfee234fa45d07f0f7727ae4a54",
+        "video": "c5e4bb53447ce93f0df12d359d4954d3733c650a1343b0c32a75fda11bd4609d",
         "poster": "8efca88dbf5ef5d8774cad748b462f31754e23bb47e8eea4d5e05aceaa8a8dd6",
         "captions": "7cca59d50f3bbada5099768264497d814ff848a4d60016f749ba0182ce4487d8",
         "transcript": "2cecf898ba16ca8600d7584785526029abf4574346ac80e8b50a8c97008738c0"
@@ -841,8 +841,8 @@
       "title": "Omtrek of oppervlakte",
       "fingerprints": {
         "misconception": "acb68ae51f0615ba40a6c386c1a35dfcae0d9e01b7b332398a1f989a85ca04a7",
-        "catalogItem": "4ba7b70d13809f5d558e3fe69b02e4b4039cf0861df7a69f421a665a86493229",
-        "video": "bbf7879f889dc759b08a5a84acc14a0cef99401428305552d47f49c832a113aa",
+        "catalogItem": "c9df0833622df4b2e8f109a163b5f9c91e994085145461c85efcc6ae171683fb",
+        "video": "fce88e75a3acb0fc4597e42bba36d1b553c7bad4fcb6eb644bdc7691c61d337a",
         "poster": "eb2659f76ba1fd3e21b291f1e19e0f7ac8ed3b710869eef8e94c2844daaba874",
         "captions": "6c4d619231378a8c92dee00de6a484b9bfcadb180b58f448921d1d0d29cd7add",
         "transcript": "11eef8699fbe4eef95b37df7acca03228c5522a6bc7434c07f3afe6d3205de00"
@@ -888,8 +888,8 @@
       "title": "De oppervlakte van een driehoek",
       "fingerprints": {
         "misconception": "44ec3215613b97452d8e7c6d3f59294d8f4d0397f87286b3c06f0907e224063a",
-        "catalogItem": "8d58e2568d550032b2a045f0317f97b1a6d873fb825035fbb8510f32fca5b2bd",
-        "video": "8b4404d177cb58d5ecd7aa84eecf7705242623163dd0c139e564421ff7ac92fd",
+        "catalogItem": "3b7b9636b22c81146646333d1ec00b0bbdc82c9c3fc6998f7ab94e42e387ae7a",
+        "video": "15e6df5f481c81c3cf29d4cfa1bd20a67023ddf6d62dd540490c28dfaa24544b",
         "poster": "1ee8d8c4ecaad586a72face350ae3c3d2734f53213291d1ee3f09976ddd9bdd9",
         "captions": "64ecce27c5faa3ca4431f77204592e7e0cae194221b43b6095b9f61495f498de",
         "transcript": "970c9dce431e66f7cdd11a6b140b62aee81b71e26d24549cfc0f8e7682b0d2ae"
@@ -933,8 +933,8 @@
       "title": "Straal of diameter",
       "fingerprints": {
         "misconception": "7cff2e8d2de303b4a67af96bb9467aa0d2fc758e22e8b70bd1d2f1718960c597",
-        "catalogItem": "07f8ae866fdf1bbb0c61a7858e5787aa366eeb52a7e7bbead0883ef947c410b7",
-        "video": "9171de2ed9c823315df93014503a6c142894f39249b7ff16cde74f49711d476b",
+        "catalogItem": "9bb6dc99d4d735393195cd94d1bbc13c3d93607ada6f201db41dde2d2a012b6a",
+        "video": "e3d939ecd3377852a800c39b37d2e3280215507c4d3ea87a71ce9461543b85c1",
         "poster": "dd42eafc3946f1a9b1d69e89cf7802236714a8c40d1aae641ceff013835e2cc1",
         "captions": "2616b094136535af71ac6a0f79d0c7df70a31bb18cf446dbf036757d1ca30e8a",
         "transcript": "1bce8bfb4876ddcf1e8c5fef651db7cb2ca041bc32b47e7a3cdbbad5f78b6555"
