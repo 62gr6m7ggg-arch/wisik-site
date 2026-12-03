@@ -589,24 +589,44 @@
       "code": "B07",
       "verdict": "aligned",
       "intendedInsight": "Bij een verhouding groeien beide hoeveelheden met dezelfde factor; vier groepjes 2 : 3 geven 8 : 12.",
-      "observedContent": "De film maakt de additive fout 2 → 8 en 3 → 9 expliciet. Vier visueel herhaalde menggroepjes tonen waarom het verschil bewaren iets anders is dan dezelfde samenstelling bewaren.",
+      "observedContent": "De crew telt zes op bij breedte en hoogte. De zwarte stroken laten zien waarom acht bij negen niet past. Vier groepjes over de breedte vragen vier keer drie panelen in de hoogte.",
       "visualEvidence": [
-        "4 s: titelkaart Verhoudingen vergroten, code B07.",
-        "12, 21, 30 en 39 s: vier groepjes met elk twee oranje siroopeenheden en drie blauwgroene watereenheden; totaaltekst 4 groepjes → 8 siroop en 12 water.",
-        "50,568 s: eindkaart met B07; poster stemt overeen."
+        {
+          "timestampsSeconds": [
+            0,
+            3
+          ],
+          "observation": "De regie schakelt de gitariste naar beide ledschermen."
+        },
+        {
+          "timestampsSeconds": [
+            19,
+            25,
+            40,
+            44
+          ],
+          "observation": "Acht bij negen laat zwarte stroken zien. Bij acht bij twaalf vult de opname het scherm."
+        },
+        {
+          "timestampsSeconds": [
+            50,
+            58
+          ],
+          "observation": "Op het tweede podium hoort bij negen hoog een breedte van zes panelen."
+        }
       ],
-      "captionEvidence": "Je kunt de groepjes herhalen of beide aantallen met vier vermenigvuldigen.",
+      "captionEvidence": "Voor dezelfde verhouding moet ook de hoogte vier keer mee.",
       "notes": [],
       "expectedMisconception": "Het verschil tussen de verhoudingsgetallen wordt opgeteld in plaats van dezelfde factor te gebruiken.",
       "videoId": "wisik-flirt-b07",
-      "title": "Verhoudingen vergroten",
+      "title": "Soundcheck op het hoofdpodium",
       "fingerprints": {
         "misconception": "627bb5eb0ad314cf480a15d69dbc6a35dbd7df62f58dc8bdb2c6111aa454a1ba",
-        "catalogItem": "7125dcb8c900aa11f03b3a08d24da65753118cb096e360a98e1b9ccec3058afb",
-        "video": "8a6d6c202fdc5d5ee0a8e05e46c9ed3e76eca2c2107f8793aa9874f8ec3e9a07",
-        "poster": "f3e1a36a9c9cf38e0f34dc62f313a827c60f3c5b30a14be7cd93c43413712a1e",
-        "captions": "88b8d4801a128b06627d19b2d27e6a11ff4f64be20448f301f8e81fca53e5329",
-        "transcript": "40774b8b308d9b02975bbf4e90d3f72b03e66904dc4a10ccc8a711b0ff14edf0"
+        "catalogItem": "aeaaf39654d3916de6dc91d8405e729defe8ad3312fbce7711b9a6c1a380fa62",
+        "video": "6d4257e0010bf60bcd70d32b2bff59ad065499afbb20131db7197e9f2ddf7a87",
+        "poster": "be2c8416a2675d2f734c6aadc984f3da90ff9fbe7f8b58833f42a0d774280daf",
+        "captions": "893e7173a6a91a0417b4ae4ecb4484743a4c68967fa889dc3c6b45c2f2a87ca2",
+        "transcript": "1063630528a065e342f698140abface47ad1f755b0122afb8a043371b754d670"
       }
     },
     {
