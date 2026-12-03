@@ -1,0 +1,33 @@
+name: D04 vanuit de gepubliceerde film overnemen
+on:
+  push:
+    branches: [transfer/d04-na-de-toegift]
+permissions:
+  contents: write
+jobs:
+  media:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ef24ed53785b444ccfe8221e3e653da103c13905
+      - name: Gecontroleerde D04-bestanden overnemen
+        run: |
+          set -euo pipefail
+          cat > "$RUNNER_TEMP/d04.sha256" <<'HASHES'
+          90ebe05d8d94a7ed2c4a17c685d69ff410f97d5d3b98f8386c4682f846031958  public/films/rekenklaar/D04/flirt.mp4
+          c119559da9c4dc5b173eb18f1bed11070ce70b2d2931ee2c90fb996e80f7a044  public/films/rekenklaar/D04/poster.jpg
+          52618a8a6c0dceebab2277c67d279a2fe31813153e32d34355b373c884e31695  public/films/rekenklaar/D04/captions.vtt
+          8bb72f106dc8b5011dacf859566c704aa3032532c334ef9d9f362ef24f8789d8  public/films/rekenklaar/D04/transcript.html
+          e76d476c5dc01db1dc0cd8c0c858dec3d1a21fabf5d76c10bbe0ce1e826ec621  public/assets/data/grabbelton-videos.json
+          3aae56f0d7806c1ef4e8d993d4cc491769f9d7dd755ddc281a65d742b99c87ee  public/assets/data/flirt-content-review.json
+          HASHES
+          while read -r hash file; do
+            curl -fsSL --retry 2 "https://e234b4d8.wisik-site.pages.dev/${file#public/}" -o "$file"
+          done < "$RUNNER_TEMP/d04.sha256"
+          sha256sum --check "$RUNNER_TEMP/d04.sha256"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -u -- public/films/rekenklaar/D04 public/assets/data
+          git commit -m 'D04: Na de toegift met Roadie'
+          git push origin HEAD:refs/heads/publish/d04-na-de-toegift
