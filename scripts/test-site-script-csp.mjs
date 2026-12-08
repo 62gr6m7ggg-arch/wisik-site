@@ -41,7 +41,7 @@ const expected = old.replace(/\bscript-src[^;\r\n]*/, policy);
 if (expected === old && !old.includes(policy + ';')) throw new Error('Geen script-src in public/_headers gevonden.');
 if (process.argv.includes('--write')) await writeFile(headersPath, expected);
 else if (expected !== old) {
-  console.error('CSP komt niet overeen met de inline scripts. Voer uit: node scripts/check-script-csp.mjs --write');
+  console.error('CSP komt niet overeen met de inline scripts. Voer uit: node scripts/test-site-script-csp.mjs --write');
   process.exitCode = 1;
 }
 console.log(`${count} uitvoerbare inline scripts gecontroleerd; ${hashes.size} exacte SHA-256-hashes.`);
