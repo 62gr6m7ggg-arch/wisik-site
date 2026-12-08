@@ -1,6 +1,6 @@
 import {modules} from './release-policy.mjs';
 export function commandsForPlan(plan,{write=false}={}) {
-  const commands=[['scripts/test-release-policy.mjs']];
+  const commands=[['scripts/test-release-policy.mjs'], ['scripts/check-script-csp.mjs']];
   for(const name of plan.modules) {
     if(name==='legacy-audio'){commands.push(['scripts/test-ownvoice-release.mjs']);continue;}
     for(const script of modules[name])commands.push([script,...(script==='scripts/test-konijnenhol.mjs'?['--media']:[]),...(write&&/^scripts\/audit-/.test(script)?['--write']:[])]);
